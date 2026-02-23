@@ -1,4 +1,4 @@
-# Code for Paper #1707
+# Code for the Paper
 
 ## Example command to run a diagnostic task
 ```
